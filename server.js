@@ -1781,6 +1781,6 @@ app.post('/webhook/deploy', (req, res) => {
 initDB()
     .then(() => {
         startJokerHintergrundjob();
-        app.listen(PORT, () => console.log(`RessourcenPool v1.8 läuft auf Port ${PORT}`));
+        app.listen(PORT, () => console.log(`RessourcenPool v2.0 läuft auf Port ${PORT}`));
     })
     .catch(err => { console.error('Startfehler:', err); process.exit(1); });

@@ -2423,7 +2423,7 @@
                 body: isFormData ? body : (body ? JSON.stringify(body) : null)
             });
 
-            if (res.status === 401) {
+            if (res.status === 401 && path !== '/auth/login') {
                 apiToken = null; sessionStorage.removeItem('rp_token'); showLogin(); return null;
             }
             const data = await res.json();
